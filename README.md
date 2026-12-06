@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/logo.svg" width="96" alt="Logo: Handball und Wertung"></p>
+<p align="center"><img src="logo.svg" width="96" alt="Logo: Handball und Wertung"></p>
 
 # E-Jugend Spielrechner
 
