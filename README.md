@@ -33,3 +33,7 @@ Unabhängige, vereinsneutrale Arbeitshilfe – kein offizielles Verbandsprodukt.
 Spieldaten werden lokal auf dem Gerät verarbeitet. Informationen zur Updateprüfung und Datensicherung findest du unter [Datenschutz](DATENSCHUTZ.md).
 
 [Fehler melden oder Verbesserung vorschlagen](https://github.com/fk-openlab/e-jugend-spielrechner/issues) (GitHub-Konto erforderlich). Bitte keine Kindernamen, personenbezogenen Spielinformationen oder unbereinigten Sicherungsdateien veröffentlichen.
+
+## Rechtliche Informationen
+
+[Impressum](IMPRESSUM.md) · [Datenschutz](DATENSCHUTZ.md)
